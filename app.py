@@ -14,7 +14,7 @@ from flask import Flask, render_template
 # historique par RegistreVentes (importé depuis magasin)
 from magasin import (Employe, Succursale, Region, Compagnie,
                      enregistrer_vente, total_par_categorie, historique)
-
+from registre import RegistreVentes
 app = Flask(__name__)
 
 
@@ -22,18 +22,18 @@ app = Flask(__name__)
 # TODO (Partie B) : remplacer chaque appel à enregistrer_vente(...)
 # par RegistreVentes().enregistrer(...)
 
-enregistrer_vente("Alice",  59.99, "Jeux vidéo")
-enregistrer_vente("Alice",  24.50, "Cartes à collectionner")
-enregistrer_vente("Alice", 119.00, "Jeux vidéo")
-enregistrer_vente("Bob",    89.99, "Jeux vidéo")
-enregistrer_vente("Bob",    34.25, "Jeux de société")
-enregistrer_vente("Carol",  44.00, "Jeux de société")
-enregistrer_vente("Carol",  12.75, "Cartes à collectionner")
-enregistrer_vente("David",  79.99, "Jeux vidéo")
-enregistrer_vente("David",  19.99, "Cartes à collectionner")
-enregistrer_vente("Emma",   64.50, "Jeux de société")
-enregistrer_vente("Emma",   29.99, "Jeux vidéo")
-enregistrer_vente("Félix",  15.00, "Cartes à collectionner")
+RegistreVentes().enregistrer_vente("Alice",  59.99, "Jeux vidéo")
+RegistreVentes().enregistrer_vente("Alice",  24.50, "Cartes à collectionner")
+RegistreVentes().enregistrer_vente("Alice", 119.00, "Jeux vidéo")
+RegistreVentes().enregistrer_vente("Bob",    89.99, "Jeux vidéo")
+RegistreVentes().enregistrer_vente("Bob",    34.25, "Jeux de société")
+RegistreVentes().enregistrer_vente("Carol",  44.00, "Jeux de société")
+RegistreVentes().enregistrer_vente("Carol",  12.75, "Cartes à collectionner")
+RegistreVentes().enregistrer_vente("David",  79.99, "Jeux vidéo")
+RegistreVentes().enregistrer_vente("David",  19.99, "Cartes à collectionner")
+RegistreVentes().enregistrer_vente("Emma",   64.50, "Jeux de société")
+RegistreVentes().enregistrer_vente("Emma",   29.99, "Jeux vidéo")
+RegistreVentes().enregistrer_vente("Félix",  15.00, "Cartes à collectionner")
 
 
 # ── Données : hiérarchie ───────────────────────────────────
